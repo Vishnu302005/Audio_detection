@@ -1,0 +1,34 @@
+# ==========================
+# Ignore dataset folders
+# ==========================
+dataset/
+dataset/*
+*.flac
+*.wav
+
+# ==========================
+# Python cache & compiled files
+# ==========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ==========================
+# Virtual environment
+# ==========================
+.venv/
+env/
+venv/
+
+# ==========================
+# Logs and temporary files
+# ==========================
+*.log
+*.tmp
+*.bak
+
+# ==========================
+# VS Code settings
+# ==========================
+.vscode/
